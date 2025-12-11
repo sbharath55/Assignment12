@@ -1,0 +1,23 @@
+.App {
+  padding: 20px;
+}
+
+.btn-teal {
+  background-color: #20c997;
+  border-color: #20c997;
+  color: white;
+}
+
+.btn-teal:hover {
+  background-color: #1aa179;
+  border-color: #1aa179;
+  color: white;
+}
+
+.btn-teal:focus {
+  background-color: #1aa179;
+  border-color: #1aa179;
+  color: white;
+  box-shadow: 0 0 0 0.25rem rgba(32, 201, 151, 0.25);
+}
+
